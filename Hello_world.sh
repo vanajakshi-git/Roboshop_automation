@@ -1,7 +1,8 @@
 #!/bin/bash
-echo ("Hello world")
+echo "Hello world"
 for i in {1..100}; do
-if (($i % 2 == 0));
+if (( i % 2 == 0 ))
 then
 echo "$i is even number"
 fi
+done
